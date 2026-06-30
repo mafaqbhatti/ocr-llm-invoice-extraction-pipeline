@@ -1,0 +1,39 @@
+# Data and generated artifacts (contain PII)
+invoices/
+extractions/
+outputs/
+ground_truth.xlsx
+ground_truth.csv
+evaluation_report.json
+confidence_report.json
+failure_analysis_report.txt
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

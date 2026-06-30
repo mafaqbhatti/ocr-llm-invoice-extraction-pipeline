@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-extraction-pipeline"
+version = "0.1.0"
+description = "OCR and LLM invoice extraction pipeline with field-level evaluation and calibrated confidence scoring"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "mafaqbhatti", email = "mafaqbhatti24@gmail.com" }]
+keywords = ["ocr", "llm", "invoice-extraction", "document-ai", "evaluation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "pytesseract>=0.3.10",
+    "pdf2image>=1.16.3",
+    "google-generativeai>=0.5.0",
+    "openpyxl>=3.1.2",
+]
+
+[project.optional-dependencies]
+viz = ["matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
